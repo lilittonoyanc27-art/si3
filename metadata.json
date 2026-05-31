@@ -1,0 +1,6 @@
+{
+  "name": "Իսպաներենի Ուսուցում",
+  "description": "Իսպաներենի քերականություն (Pretérito Perfecto) և 6 ինտերակտիվ խաղեր հայերենով",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
